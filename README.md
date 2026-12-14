@@ -1,4 +1,4 @@
-# Sprint 7: Consola y Bases de Datos
+#  Consola y Bases de Datos
 
 **Autor:** Sebastián Díaz
 **Grupo:** 85
