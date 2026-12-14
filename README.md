@@ -1,9 +1,9 @@
 #  Consola y Bases de Datos
 
 **Autor:** Sebastián Díaz
-**Grupo:** 85
 
-Este repositorio reúne las soluciones del Sprint 7, que se divide en dos bloques: análisis de registros (logs) desde la consola de Linux y consultas SQL sobre una base de datos de taxis.
+
+Este repositorio reúne las soluciones  que se divide en dos bloques: análisis de registros (logs) desde la consola de Linux y consultas SQL sobre una base de datos de taxis.
 
 ---
 
